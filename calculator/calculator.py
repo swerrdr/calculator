@@ -8,9 +8,11 @@ class Calculator:
         return a - b
 
     def multiply(self, a, b): 
+        """Возвращает произведение двух чисел."""
         return a * b
 
     def divide(self, a, b):
+        """Возвращает результат деления двух чисел."""
         return a / b
 
 def get_number(prompt):

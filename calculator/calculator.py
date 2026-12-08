@@ -1,5 +1,11 @@
 class Calculator:
-    pass
+    def add(self, a, b):
+        """Возращает сумму двух чисел."""
+        return a + b
+
+    def subtract(self, a, b):
+        """Возращает разность двух чисел."""
+        return a - b
 
 def get_number(prompt):
     while True:

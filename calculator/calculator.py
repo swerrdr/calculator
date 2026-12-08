@@ -9,7 +9,14 @@ def get_number(prompt):
             print("Некорректный ввод. Пожалуйста, введите число.")
 
 def main():
-    print("Консольный калькулятор v0.1.0")
+    calc = Calculator()
+    
+    print("\n--- МЕНЮ КАЛЬКУЛЯТОРА (feature/menu) ---")
+    print("1. Сложение (+)")
+    print("2. Вычитание (-)")
+    print("3. Умножение (*)")
+    print("4. Деление (/)")
+    print("5. Выход")
 
 if __name__ == "__main__":
     main()

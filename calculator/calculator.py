@@ -24,8 +24,26 @@ def main():
         if choice == '5':
             print("До свидания!")
             break
+
+        if choice in ['1', '2', '3', '4']:
+            num1 = get_number("Введите первое число: ")
+            num2 = get_number("Введите второе число: ")
+
+            result = None
+            if choice == '1':
+                result = calc.add(num1, num2)
+            elif choice == '2':
+                result = calc.subtract(num1, num2)
+            elif choice == '3':
+                result = calc.multiply(num1, num2)
+            elif choice == '4':
+                result = calc.divide(num1, num2)
+
+            if result is not None:
+                print(f"Результат: {result}")
         else:
             print("Неверный выбор, попробуйте снова.")
+
 
 
 if __name__ == "__main__":

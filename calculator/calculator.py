@@ -2,6 +2,9 @@ class Calculator:
     def add(self, a, b):
         return a + b
 
+    def subtract(self, a, b):
+        return a - b
+
 def get_number(prompt):
     while True:
         try:

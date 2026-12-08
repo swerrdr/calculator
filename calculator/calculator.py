@@ -10,6 +10,9 @@ class Calculator:
     def multiply(self, a, b): 
         return a * b
 
+    def divide(self, a, b):
+        return a / b
+
 def get_number(prompt):
     while True:
         try:
